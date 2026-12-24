@@ -37,7 +37,7 @@
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^24.7.2",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.5",
     "electron": "^42.11.16",
     "electron-builder": "^26.8.1",
     "typescript": "^5.9.3",
